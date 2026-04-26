@@ -10,11 +10,11 @@ KokaGL is going to have most of the staples of a renderer. A parser, inputs, and
 * A future-frame temporal anti-aliasing implementation. Let N be the number of frames drawn; At any given moment, N is buffered while N-1 along with a motion vector is sent to a TAA algorithm to represent the current display image. The TAA algorithm can access N in a buffer that perfectly represents the pixels in the future. I believe this will produce an excellent visual quality output at the cost of an extra frame of latency however, this chains nicely into...
 
 * An implementation of Oculus Asynchronous Screen Warp for 2D screens. This is a system that re-projects the current frame buffer in accordance with the most recent camera inputs. If implemented well, it perceptually makes a low frame rate feel like a higher one by making camera movement fluid even when the GPU has not produced a new frame. 
-Current implementation of this method suffer from a simple issue: When a frame is re-projected, there is no information to fill-in where the camera is looking at near the edges. And so...
+Current implementation of this method suffer from a simple issue: When a frame is re-projected, there is no information to fill-in where the camera is looking at near the edges.
 
-* I believe that these two techniques combined can compliment each other. Because FFTAA adds another frame of latency, ASW can bite back some of the perceived mouse input latency. Where ASW doesn't have information near the edge to fill in on re-projection, FFTAA conveniently carries one frame of information from the future- They seem like mutually beneficial systems. 
+I believe that these two techniques combined can compliment each other. Because FFTAA adds another frame of latency, ASW can bite back some of the perceived mouse input latency. Where ASW doesn't have information near the edge to fill in on re-projection, FFTAA conveniently carries one frame of information from the future- They seem like mutually beneficial systems.
 
-There are a few downside to this pipeline:
+However, there are a few downside to this pipeline:
 * Latency- you will simply have more of it; Inherent to the fact that a frame is being buffered. In practice, this means that you must target higher frame rates. Since I have set a decent latency threshold of 50 ms, you must target 40fps as the floor to use FFTAA since it is double buffered.
 * Actors and animations in the world will always be a frame behind, however, client-server based physics engines such as Valve's Source Engine already do this. And if a physics engine were implemented into kokaGL, honestly everything would be temporally lined up.
 * The overhead is still unknown as I have not gotten to the implementation stage yet. It is possible that the computational needed for such a pipeline might outweigh the perpetual smoothness and sharpness gained.
