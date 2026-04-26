@@ -1,4 +1,3 @@
-## Design Decisions
 This documentation mostly cover quirks and idiosyncrasies that I am developing around.
 
 ### Framerate
