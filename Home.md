@@ -1,6 +1,4 @@
-# Welcome to the kokaGL wiki!
-
-## Info
+## Welcome to the KokaGL Wiki
 
 ### Background 
 
