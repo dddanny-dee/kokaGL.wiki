@@ -1,6 +1,5 @@
 # Welcome to the kokaGL wiki!
 
-
 ## Info
 
 ### Background 
@@ -32,3 +31,13 @@ __Note: A scene going below this frame rate will make the dev UI unresponsive, a
 * A latency I want  to target in KokaGL is no more than 50ms. I personally find latency added above this to degrade quick inputs. In practice, this means that scenes should target a 40fps minimum.  This is because the double-buffer required to make FFTAA work will stay below a 50 ms latency floor.
 
 * If you choose not to use FFTAA, KokaGL scenes should not go below 30fps, as I personally find the motion clarity to be poor below this framerate.
+
+# Documentation / Personal Notes
+
+### Libraries 
+
+This was the first project taught me a lot more about how to integrate external libraries into my project. I had a habit of trying to make my own matrix or parser libraries, but quickly learned that this was a distraction from actually learning the graphics pipeline.
+
+ - Since windowing is specific to platforms, GLFW3 is an external dependency. 
+
+ - Since AssImp is a rather large library, it is an external dependency.
