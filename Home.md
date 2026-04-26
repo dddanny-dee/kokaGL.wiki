@@ -32,12 +32,12 @@ __Note: A scene going below this frame rate will make the dev UI unresponsive, a
 
 * If you choose not to use FFTAA, KokaGL scenes should not go below 30fps, as I personally find the motion clarity to be poor below this framerate.
 
-# Documentation / Personal Notes
+## Background
 
-### Libraries 
+### Implementation
 
-This was the first project taught me a lot more about how to integrate external libraries into my project. I had a habit of trying to make my own matrix or parser libraries, but quickly learned that this was a distraction from actually learning the graphics pipeline.
+- I encountered ownership and lifetime issues- This is the first project where implementing class destructors actually made sense given OpenGL's global state. Many classes in this project are just OpenGL managed objects wrapped up for convenience.
 
- - Since windowing is specific to platforms, GLFW3 is an external dependency. 
+### Platforms
 
- - Since AssImp is a rather large library, it is an external dependency.
+- Porting this project to MacOS was pretty straightforward, I mainly just had to switch to cross-platform available tooling and create another VSCode profile.
