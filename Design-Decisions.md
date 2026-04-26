@@ -6,10 +6,10 @@ This documentation mostly cover quirks and idiosyncrasies that I am developing a
 
 * KokaGL will be set to a framerate of 20 when the window is not currently focused. 
 This is an energy-saving feature that can be disabled. 
-__ Note: A scene going below this frame rate will make the dev UI unresponsive since it is immediately rendered. __
+__Note: A scene going below this frame rate will make the dev UI unresponsive since it is immediately rendered.__
 
 ### Latency
 
 * A latency I want to target in KokaGL is no more than 50ms. I personally find latency above this threshold to degrade quick inputs. In practice, this means that scenes should target a 40fps minimum since the double-buffer required to make FFTAA work will stay below a 50 ms latency floor. 
-__ Note: If you choose not to use FFTAA, KokaGL scenes should not go below 30fps, as I personally find the motion clarity to be poor below this framerate. __
+__Note: If you choose not to use FFTAA, KokaGL scenes should not go below 30fps, as I personally find the motion clarity to be poor below this framerate.__
 
