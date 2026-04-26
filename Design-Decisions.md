@@ -7,7 +7,7 @@ This documentation mostly cover quirks and idiosyncrasies that I am developing a
 * KokaGL will be set to a framerate of 20 when the window is not currently focused. 
 This is an energy-saving feature that can be disabled.
 
-* A scene going below to absurdly low frame rates will make the dev UI unresponsive since it is immediately rendered. I do not plan to fix until ASW (discussed in Goals) decouples the frame rate from the window. 
+* A scene going below to absurdly low frame rates will make the dev UI unresponsive since it is immediately rendered. I do not plan to fix until I decouple frame rate from the window for ASW. (discussed in Goals)
 
 ### Latency
 
