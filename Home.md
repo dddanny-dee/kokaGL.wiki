@@ -14,6 +14,7 @@ KokaGL is going to have most of the staples of a renderer. A parser, inputs, and
 * An implementation of Oculus Asynchronous Screen Warp for 2D screens. This is a system that re-projects the current frame buffer in accordance with the most recent camera inputs. If implemented well, it perceptually makes a low frame rate feel like a higher one by making camera movement fluid even when the GPU has not produced a new frame. 
 Current implementation of this method suffer from a simple issue: When a frame is re-projected, there is no information to fill-in where the camera is looking at near the edges.
 
+## Tradeoffs
 I believe that these two techniques combined can compliment each other. Because FFTAA adds another frame of latency, ASW can bite back some of the perceived mouse input latency. Where ASW doesn't have information near the edge to fill in on re-projection, FFTAA conveniently carries one frame of information from the future- They seem like mutually beneficial systems.
 
 However, there are a few downside to this pipeline:
