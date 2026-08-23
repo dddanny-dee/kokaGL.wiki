@@ -1,5 +1,3 @@
-# Assets: Making models for kokaGL
-
 ## Parsing
 ### glTF 2.0 is the only supported file format for model loading.
 As of v0.7.0, kokaGL's model parser does NOT support the following from the glTF 2.0 specification:
@@ -15,7 +13,7 @@ It does, however, support the following features.
  - Multi-material mesh loading
  - PBR+ material texture components.
 
-## Blender configuration
+## Blender Configuration
 
 kokaGL's model parser was designed with Blender's (.glb/.gltf) default export presets in mind.
 
