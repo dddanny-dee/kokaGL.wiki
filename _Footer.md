@@ -1,6 +1,4 @@
-Welcome to the KokaGL Wiki!
-
-## Background
+## Welcome to the KokaGL Wiki!
 kokaGL is a graphics library with a compartmentalized OpenGL rendering backend. I use it as a learning platform for software developmen and rendering architecture.
 
 ## Goals
