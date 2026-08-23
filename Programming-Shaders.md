@@ -18,3 +18,21 @@ You would access a light's members by doing Light[n] where n >= 0 and n < 4.
 
 ### Misc uniforms
  - ```int time``` (milliseconds in integers since program epoch)
+
+## Mesh Material Bindings
+
+### Blinn-Phong
+ - ```sampler2D baseColor```
+
+### PBR
+ - ```sampler2D baseColor```
+ - ```sampler2D orm```
+ - ```sampler2D normal```
+
+### Depth Map
+ - ```(none)```
+
+## Billboard Bindings
+
+### Default
+- ```sampler2D baseColor```
