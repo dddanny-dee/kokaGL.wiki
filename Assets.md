@@ -5,7 +5,7 @@
 As of v0.7.0, kokaGL's model parser does NOT support the following from the glTF 2.0 specification:
  - Skinning
  - Animation
- - Multiple Scenes [(deprecated by khronos)](https://www.khronos.org/blog/introducing-gltf-2.1-with-complex-scenes)
+ - Multiple Scenes [(deprecated in glTF 2.1, but worth mentioning)
  - Lights (extension, wip)
  - Camera (extension, wip)
 
