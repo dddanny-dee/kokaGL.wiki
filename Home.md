@@ -1,5 +1,7 @@
 ## Welcome to the KokaGL Wiki!
-kokaGL is a graphics library with a compartmentalized OpenGL rendering backend. I use it as a learning platform for software developmen and rendering architecture.
+kokaGL is a cross-platform rendering library written with C++23.
+
+It was designed with API agnostic structs, layouts, and features to enable growth in other rendering backends. Right now it uses an OpenGL 4.1, with Vulkan being researched.
 
 ## Goals
 Some broad goals I'd like to maintain is:
