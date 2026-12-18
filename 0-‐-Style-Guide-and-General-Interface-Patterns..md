@@ -33,7 +33,7 @@ Should use snake_case.
 
 
 # Interface Patterns  
-## Member Variables.  
+## Member Variables  
 Should never be exposed if the class's functionality relies on it.  
 Generally should only be used for debugging, prototyping, or passive structs.  
 
