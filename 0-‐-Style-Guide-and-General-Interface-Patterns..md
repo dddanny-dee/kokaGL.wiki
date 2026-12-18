@@ -56,11 +56,11 @@ Generally should only be used for debugging, prototyping, or passive structs.
 Almost always where assignment should happen, since it enforces error checking and optimization.  
 
 ### Getter Functions
-Returns read only value or reference for objects >32 bytes.   
+Returns read only value or reference for objects >16 bytes.   
 Do not optimize return values. Apparently compilers do this for you where trying messes it up.
 
 ## Function parameters
-Should be passed by value <32 bytes and by reference >32 bytes.
+Should be passed by value <16 bytes and by reference >=16 bytes.
 Example:  
 `void func(float3 vec)`  
 `void func(const float4x4& mat)` 
