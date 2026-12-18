@@ -2,7 +2,7 @@
 ## Overview
 I have configured this project to run with an -O2 level of optimization, since going lower than this makes file parsers very slow.  
 `cmake --presets debug`  
-`cmake --build build/debug`
+`cmake --build build/debug`  
 This works on Linux, MacOS, and Windows.
 
 ## Debug Flags
