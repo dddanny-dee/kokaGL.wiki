@@ -26,7 +26,7 @@ Example:
 Example:  
 `ExampleClass* ExampleClass.Get()`
   
-## External data  
+## External Data  
 Should use snake_case.  
 `json.at("shader_name")`  
 
