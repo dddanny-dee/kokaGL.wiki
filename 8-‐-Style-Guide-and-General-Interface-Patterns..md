@@ -18,7 +18,7 @@ Should be prefixed with 'Set'.
 Examples:  
 `void SetMemberVar()`  
 
-### Getter functions  
+### Getter Functions  
 Should *not* be prefixed unless the returned object is the object's pointer
 Example:  
 `ExampleClass.MemberVar()`  
@@ -36,8 +36,8 @@ Should use snake_case.
 Should never be exposed if the class's functionality relies on it.  
 Generally should only be used for debugging, prototyping, or passive structs.  
 
-## Member functions  
-### Setter functions  
+## Member Functions  
+### Setter Functions  
 Almost always where assignment should happen, since it enforces error checking and optimization.  
 
 ### Getter Functions  
