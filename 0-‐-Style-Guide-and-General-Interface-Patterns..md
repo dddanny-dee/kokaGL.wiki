@@ -47,6 +47,7 @@ Example:
 
 
 # Interface Patterns
+
 ## Member Variables
 Should never be exposed if the class's functionality relies on it.  
 Generally should only be used for debugging, prototyping, or passive structs.  
@@ -87,4 +88,4 @@ Example:
 `class Window` Abstract class contains shared SDL initialization.  
 `class WindowMetal` Inherits from `Class Window`  
 `WindowMetal()` passes applicable parameters to `Window()`  
-`virtual ~Window()` runs after `~WindowMetal()` is called.  
+`virtual ~Window()` runs after `~WindowMetal()` is called.
