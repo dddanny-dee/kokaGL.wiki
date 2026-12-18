@@ -1,4 +1,4 @@
-# These are outdated! Will update when finalized! 
+# Outdated Information! Will update when finalized! 
 
 ## Global Uniforms Available
 
