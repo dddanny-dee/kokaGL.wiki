@@ -60,11 +60,10 @@ Returns read only value or reference for objects >32 bytes.
 Do not optimize return values. Apparently compilers do this for you where trying messes it up.
 
 ## Function parameters
-Should be passed by reference >32 bytes.  
+Should be passed by value <32 bytes and by reference >32 bytes.
 Example:  
 `void func(float3 vec)`  
-`void func(float4x4& mat)`  
-Should be passed by value <32 bytes.  
+`void func(float4x4& mat)` 
 
 ## Memory
 ### Raw Pointers
