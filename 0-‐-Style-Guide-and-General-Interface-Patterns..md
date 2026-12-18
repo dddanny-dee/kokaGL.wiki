@@ -58,11 +58,11 @@ Enforces no-copy on larger objects like matrices.
 
 ## Memory  
 ### Raw Pointers  
-Should be used if and only if:
+1. Should be used if
 * Invoking a function whose return object points to memory outside of C++.
-* The underlying object's usage must be within the scope of it's declaration  
+* An underlying object's usage remains within the scope of its declaration  
 
-These type of objects should typically be wrapped in a class that define:  
+2. Must The underlying object should typically be wrapped in a class that define:  
 * Allocation and invariants (through construction)
 * Copy and move behavior (through class overloads)  
 * Mutability (through class member functions)
@@ -70,4 +70,4 @@ These type of objects should typically be wrapped in a class that define:
 * Deallocation (through destruction)
 
 ### Smart Pointers
-Should be used for pure C++ objects or where the criteria specified in the Raw Pointer section is met. 
+Should be used for C++ objects and if all qualifiers in Raw Pointers #2 are met.
