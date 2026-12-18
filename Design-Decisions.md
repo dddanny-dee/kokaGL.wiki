@@ -1,3 +1,5 @@
+# Outdated Information! Will update when finalized! 
+
 This documentation mostly cover quirks and idiosyncrasies that I am developing around.
 
 ### Framerate
