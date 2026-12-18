@@ -1,3 +1,5 @@
+# Outdated Information! Will update when finalized! 
+
 ## Welcome to the KokaGL Wiki!
 kokaGL is a cross-platform rendering library written with C++23.
 
