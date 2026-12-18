@@ -1,3 +1,4 @@
+Authored by hand by Ari.
 # Style Guide  
 ## Variables  
 Should use camelCase.  
