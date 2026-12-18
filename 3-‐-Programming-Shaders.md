@@ -1,3 +1,5 @@
+# These are outdated! Will update when finalized! 
+
 ## Global Uniforms Available
 
 ### Primary viewport uniforms
